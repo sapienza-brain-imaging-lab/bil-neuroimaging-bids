@@ -16,6 +16,11 @@ summary = "Find brain images in BIDS datasets and open them with their events"
 "Getting Started Guide" = [
 ]
 
+[dependencies]
+BILNeuroimagingDataToolbox = { version = ">=0.1.0", id = "218f7bf3-a708-4ef2-b96f-f03cdc547441" }
+SerializationToolbox = { version = ">=0.1.1", id = "38ce881e-0cc2-4fd2-b6ba-0675203902ff" }
+SimpleLogToolbox = { version = ">=0.2.2", id = "f9ca4b75-8906-43a9-b98c-ff02b79e1235" }
+
 [[package]]
 supported-platforms = [
     "windows",
