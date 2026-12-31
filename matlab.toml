@@ -1,0 +1,38 @@
+name = "BIL Neuroimaging BIDS Toolbox"
+
+[folders]
+path = [
+    "toolbox",
+]
+
+[project]
+summary = "Find brain images in BIDS datasets and open them with their events"
+
+[project.labels."Toolbox - Toolbox1"]
+"App Gallery File" = [
+]
+"Toolbox Image File" = [
+]
+"Getting Started Guide" = [
+]
+
+[[package]]
+supported-platforms = [
+    "windows",
+    "linux",
+    "macos",
+]
+release-compatibility = ">=24.2.*"
+use-license-bsd = false
+output-folder = "release"
+output-file-name = "bil-neuroimaging-bids.mltbx"
+provider.organization = "Sapienza University"
+provider.name = "Gaspare Galati"
+provider.email = "gaspare.galati@uniroma1.it"
+name = "BILNeuroimagingBidsToolbox"
+description = "Search the scans of a BIDS dataset and of its derivatives, and open them with their events and metadata"
+display-name = "BIL Neuroimaging BIDS Toolbox"
+summary = "Find brain images in BIDS datasets and open them with their events"
+package-root = "toolbox"
+version = "0.1.0"
+id = "77de1c31-6cc8-490f-8bdf-4abdb191ce1d"
